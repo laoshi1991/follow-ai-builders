@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-08T17:26:11.619Z",
+  "generatedAt": "2026-12-09T19:39:51.022Z",
   "lookbackHours": 72,
   "podcasts": [],
   "stats": {
     "podcastEpisodes": 0
   },
   "errors": [
+    "YouTube: Failed to fetch videos for Latent Space: HTTP 429",
     "YouTube: Failed to fetch videos for Training Data: HTTP 429",
     "YouTube: Failed to fetch videos for No Priors: HTTP 429",
     "YouTube: Failed to fetch videos for Unsupervised Learning: HTTP 429",
